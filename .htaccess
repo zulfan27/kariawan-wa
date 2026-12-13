@@ -1,0 +1,7 @@
+# Matikan directory browsing
+Options -Indexes
+
+# Lindungi file konfigurasi, SQL, dan dokumentasi
+<FilesMatch "^(database\.sql|README\.md)$">
+    Require all denied
+</FilesMatch>

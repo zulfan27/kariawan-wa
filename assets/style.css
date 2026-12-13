@@ -1,0 +1,92 @@
+body {
+    background-color: #f3f6fb;
+    color: #1f2937;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.nav-main {
+    background: linear-gradient(100deg, #0f766e, #164e63);
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.1);
+}
+
+.hero {
+    background: linear-gradient(120deg, #0f766e, #155e75);
+    color: #ffffff;
+    border-radius: 22px;
+    padding: 34px;
+}
+
+.card {
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+.stat {
+    padding: 22px;
+}
+
+.stat .num {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.btn-primary {
+    background-color: #0f766e;
+    border-color: #0f766e;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #115e59;
+    border-color: #115e59;
+}
+
+.form-control,
+.form-select {
+    padding: 0.7rem;
+    border-radius: 10px;
+}
+
+.table thead th {
+    background-color: #e8f4f2;
+    white-space: nowrap;
+}
+
+.auth-wrap {
+    max-width: 650px;
+    margin: 24px auto;
+}
+
+.badge-soft {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.muted {
+    color: #64748b;
+}
+
+/* Jam Digital & Jadwal Kerja */
+.clock-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    padding: 16px 24px;
+}
+
+.clock-time {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+.work-schedule-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 14px 18px;
+    border-left: 5px solid #0f766e;
+}
